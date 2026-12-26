@@ -1,6 +1,7 @@
 {
   "subdomain": "freevpngateway.app",
   "records": {
-    "CNAME": "s8mz3xw6.up.railway.app"
+    "CNAME": "s8mz3xw6.up.railway.app",
+    "TXT": "railway-verify=65bc528a84eef46cf65e43f91a94af2b8b7698b9c818adf8a333304cbf1ead71"
   }
 }
