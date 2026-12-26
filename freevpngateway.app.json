@@ -1,0 +1,6 @@
+{
+  "subdomain": "freevpngateway.app",
+  "records": {
+    "CNAME": "s8mz3xw6.up.railway.app"
+  }
+}
